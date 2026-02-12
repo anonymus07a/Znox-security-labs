@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Znox Security Labs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Proyecto.css">
+    <!-- Favicon -->
+  <link rel="shortcut icon" href="./img/hacker.png" type="image/x-icon">
+  <meta name="description" content="Znox Security Labs - Pentesting ético, hardening y formación en ciberseguridad">
+</head>
+
+<body>
+  <header class="cabecera">
+
+    <!-- Vídeo fondo -->
+    <video id="video-fondo" autoplay muted loop playsinline>
+      <source src="./img/videofon.mp4" type="video/mp4">
+    </video>
+
+    <!--texto y logos-->
+    <div class="cabecera-contenido">
+      <!-- LOGO 1-->
+      <img class="logo-principal" src="./img/log1.jpg" alt="logo 1">
+
+      <div class="cabecera-texto">
+        <h1 class="titulo-principal">Znox Security Labs</h1>
+        <h4 class="subtitulo">Protege tu privacidad</h4>
+      </div>
+
+      <!-- LOGO 2-->
+      <img class="logo-principal" src="./img/log2.jpg" alt="logo 2">
+      </div>
+    </div>
+
+    <div class="cabecera-acciones">
+      <button id="btn-tema" class="btn-accion">Cambiar Color</button>
+      <button id="btn-toggle-galeria" class="btn-accion">Mostrar/Ocultar galería</button>
+    </div>
+  </header>
+
+  <nav class="menu-navegacion" aria-label="Menú principal">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#precios">Precios</a></li>
+      <li><a href="#sabias">Sabias Que</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="ajax.html">Vulnerabilidades</a></li>
+    </ul>
+  </nav>
+
+  <!--Contenido principal-->
+  <main>
+
+    <section id="inicio" class="seccion">
+      <h2>Bienvenido a Znox Security Labs</h2>
+
+      <!-- Texto con columnas-->
+      <p class="columnas-texto">
+        Znox Security Labs ofrece servicios profesionales de auditoría, pentesting ético y consultoría en ciberseguridad.
+        Nuestra misión es detectar y corregir vulnerabilidades antes de que sean explotadas. Trabajamos con metodología
+        documental y pruebas prácticas autorizadas.
+      </p>
+
+      <!-- Videos-->
+      <div class="videos-row">
+
+        <video controls class="video-demo">
+          <source src="./img/Video1.mp4" type="video/mp4">
+          Tu navegador no soporta vídeo.
+        </video>
+
+        <video controls class="video-demo">
+          <source src="./img/video2.mp4" type="video/mp4">
+          Tu navegador no soporta vídeo.
+        </video>
+
+        <video controls class="video-demo">
+          <source src="./img/video3.mp4" type="video/mp4">
+          Tu navegador no soporta vídeo.
+        </video>
+      </div>
+    </section>
+
+    <!--Servicios-->
+    <section id="servicios" class="seccion">
+      <h2>Servicios de la Empresa</h2>
+
+      <h3>Lista de servicios principales</h3>
+      <ul class="lista1">
+        <li>Pentesting ético</li>
+        <li>Protección de datos</li>
+        <li>Análisis de vulnerabilidades</li>
+        <li>Hardening de sistemas
+          <ul>
+            <li>Servidores</li>
+            <li>Redes</li>
+            <li>Dispositivos personales</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>Etapas de una auditoría</h3>
+      <ol class="lista2">
+        <li>Reconocimiento</li>
+        <li>Enumeración</li>
+        <li>Explotación
+          <ol>
+            <li>Pruebas automáticas</li>
+            <li>Pruebas manuales</li>
+          </ol>
+        </li>
+        <li>Informe final</li>
+      </ol>
+
+      <!-- Audio-->
+      <audio controls>
+        <source src="./img/Sonne.mp3" type="audio/mp3">
+        Tu navegador no soporta audio.
+      </audio>
+    </section>
+
+    <!-- Galeria-->
+    <section id="galeria" class="seccion">
+      <h2>Galería de Imágenes</h2>
+      <div class="galeria" id="galeria-grid">
+        <img src="./img/ft1.jpeg" alt="Galería 1">
+        <img src="./img/f2.jpeg" alt="Galería 2">
+        <img src="./img/ft7.jpg" alt="Galería 3">
+        <img src="./img/ft4.jpg" alt="Galería 4">
+
+        <img src="./img/f5.jpg" alt="Galería 5">
+        <img src="./img/ft6.jpg" alt="Galería 6">
+        <img src="./img/ft3.jpg" alt="Galería 7">
+        <img src="./img/f8.jpg" alt="Galería 8">
+
+        <img src="./img/f9.jpg" alt="Galería 9">
+        <img src="./img/ft10.jpg" alt="Galería 10">
+        <img src="./img/ft11.jpg" alt="Galería 11">
+        <img src="./img/ft12.jpg" alt="Galería 12">
+
+        <img src="./img/ft13.jpg" alt="Galería 13">
+        <img src="./img/ft14.jpg" alt="Galería 14">
+        <img src="./img/ft15.jpg" alt="Galería 15">
+        <img src="./img/ft16.jpg" alt="Galería 16">
+      </div>
+    </section>
+
+    <!--Tabla-->
+    <section id="precios" class="seccion">
+      <h2>Tabla de Precios</h2>
+
+      <table class="tabla tabla-completa" summary="Comparativa de planes Znox">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Dispositivos</th>
+            <th>Soporte</th>
+            <th>Entrega</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Básico</td>
+            <td>1</td>
+            <td>Email</td>
+            <td>7 días</td>
+            <td>80€</td>
+          </tr>
+          <tr>
+            <td>Pro</td>
+            <td>5</td>
+            <td>Prioritario</td>
+            <td>5 días</td>
+            <td>150€</td>
+          </tr>
+          <tr>
+            <td>Business</td>
+            <td>10</td>
+            <td>24/7</td>
+            <td>48h</td>
+            <td>250€</td>
+          </tr>
+          <tr>
+            <td>Enterprise</td>
+            <td>Ilimitado</td>
+            <td>Dedicado</td>
+            <td>Personalizado</td>
+            <td>Contactar</td>
+          </tr>
+          <tr>
+            <td>Formación</td>
+            <td>Curso</td>
+            <td>Asistencia</td>
+            <td>Continuo</td>
+            <td>120€</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Información como en acordeon -->
+    <section id="acordeon" class="seccion">
+      <h2>¿Sabias Que?..</h2>
+      <p>Inforamción basica pero útil para saber algo más.</p>
+
+      <button class="acordeon">¿Qué es un pentest?</button>
+      <div class="panel">
+        <p>Un pentest es una prueba autorizada que simula ataques para detectar vulnerabilidades en sistemas.</p>
+      </div>
+
+      <button class="acordeon">Fases de un informe</button>
+      <div class="panel">
+        <p>Reconocimiento, enumeración, explotación y entrega de informe con recomendaciones.</p>
+      </div>
+
+      <button class="acordeon">Buenas prácticas</button>
+      <div class="panel">
+        <p>Backups, actualizaciones, políticas de contraseñas y monitorización continua.</p>
+      </div>
+    </section>
+
+    <!-- Contacto-->
+    <section id="contacto" class="seccion">
+      <h2>Formulario de Contacto</h2>
+
+      <form class="formulario" action="#" method="post" target="_blank">
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text">
+
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <div class="form-acciones">
+          <button type="submit" class="btn-enviar">Enviar</button>
+          <button type="reset" class="btn-reset">Limpiar</button>
+        </div>
+      </form>
+
+      <h3>Ubicación</h3>
+
+      <!-- Mapa-->
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25357.44172588782!2d-1.9625448311917726!3d37.39739419991775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd652ef0f45ea01d%3A0x55004e7f698b204b!2zSHXDqXJjYWwtT3ZlcmEsIEFsbWVyw61h!5e0!3m2!1ses!2ses!4v1764673657883!5m2!1ses!2ses"
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </section>
+
+  </main>
+
+  <!-- Pie-->
+  <footer class="pie">
+    <p>© 2025 Znox Security Labs · Proyecto 2ºSMR · Alejandro Ávila García</p>
+  </footer>
+
+
+
+  <!--SCRIPTS acordeón, tema y galería-->
+  <script>
+    // Acordeón
+    document.querySelectorAll('.acordeon').forEach((boton) => {
+      boton.addEventListener('click', function () {
+        this.classList.toggle('activo');
+        const panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        }
+      });
+    });
+
+    // Colores
+    const acentos = ['#00ff9f','#7afcff','#ff7ab6'];
+    let i = 0;
+    document.getElementById('btn-tema').addEventListener('click', () => {
+      i = (i + 1) % acentos.length;
+      document.documentElement.style.setProperty('--acento', acentos[i]);
+    });
+
+    // Galeria
+    document.getElementById('btn-toggle-galeria').addEventListener('click', () => {
+      const g = document.getElementById('galeria-grid');
+      if (g.style.display === 'none') g.style.display = 'grid';
+      else g.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>

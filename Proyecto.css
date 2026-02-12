@@ -1,0 +1,412 @@
+/* 
+Proyecto final - Znox Security Labs
+Alejandro Ávila García
+*/
+
+*{
+   box-sizing: 
+   border-box; 
+   margin:0;
+   padding:0; 
+}
+
+html,body{ 
+    height:100%; 
+    background:var(--fondo); 
+    color:var(--texto); 
+    font-family: 'Roboto Mono', monospace; 
+    background-image: url('./img/fondoimg.jpg');
+    background-size: cover;
+    background-position: center center;
+    height: 1600px;
+    background-attachment: fixed;
+}
+
+/*VARIABLES*/
+:root{
+  --fondo: #0d0d0d;
+  --texto: #e4e4e4;
+  --acento: #00ff91; /*botones, bordes, sombras */
+  --radio: 8px;
+  --maxancho: 1100px;
+  font-size: 16px;
+}
+
+/*CURSORES PERSONALIZADOS*/
+body{ cursor: url("./img/cursor1.cur"), auto;}
+
+.menu-navegacion a:hover { cursor: url("./img/cursor3.cur"), auto;}
+
+.galeria img { cursor: url("./img/cursor4.cur"), auto;}
+
+button, .btn-enviar, .btn-reset { cursor: url("./img/cursor5.cur"), auto; }
+
+/*CABECERA (video de fondo y contenedor)*/
+.cabecera {
+  position: relative;
+  width: 100%;
+  height: 200px; /* AJUSTA EL TAMAÑO QUE QUIERAS */
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* vídeo de fondo en header */
+#video-fondo {
+ position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* contenido del header por encima del vídeo */
+.cabecera-contenido{
+  position: relative;
+  z-index: 2;
+  max-width: var(--maxancho);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 16px;
+  gap: 12px;
+}
+
+/* logo imagen */
+.logo-principal{ 
+   width:72px; 
+   height:auto; 
+   border-radius:8px; 
+   border:2px solid rgba(0,255,159,0.12); 
+}
+
+/* logo svg (derecha) */
+.logo-svg{ 
+   width:56px; 
+   height:56px; 
+}
+
+/* texto cabecera (centrado) */
+.cabecera-texto{
+   flex:1; 
+   text-align:center; 
+}
+
+.titulo-principal { 
+   color:var(--acento); 
+   font-size:2.4rem; 
+   margin-bottom:4px; 
+   text-shadow: 0 2px 8px rgba(0,0,0,0.6); 
+}
+
+.subtitulo { 
+   color:#bfbfbf; 
+   font-size:1rem; 
+   margin-top:0; 
+}
+
+/* acciones del header (botones) */
+.cabecera-acciones{ 
+   position: relative; 
+   z-index:2; 
+   display:flex; 
+   gap:8px; 
+   justify-content:center; 
+   padding:8px 0 16px 0; 
+}
+
+.btn-accion{
+  background:teal;
+  border:1px solid rgba(255,255,255,0.06);
+  color:var(--texto);
+  padding:8px 12px;
+  border-radius:6px;
+  transition: all .22s ease;
+}
+.btn-accion:hover{ 
+   transform: translateY(-3px); 
+   box-shadow: 0 8px 20px rgba(0,0,0,0.6); 
+}
+
+/*MENÚ (horizontal) con animación de transición*/
+
+.menu-navegacion{
+  background-color: #1b1919;
+  border-bottom: 2px solid rgba(43, 189, 133, 0.06);
+}
+
+.menu-navegacion ul{ 
+   list-style:none;
+    display:flex; 
+    gap:16px; 
+    justify-content:center; 
+    padding:12px; 
+    max-width:var(--maxancho); 
+    margin:0 auto; 
+   }
+
+.menu-navegacion li{ 
+   display:inline-block; 
+}
+
+.menu-navegacion a{ 
+   text-decoration:none; 
+   color:var(--acento); 
+   font-weight:700; 
+   padding:8px 12px; 
+   border-radius:6px; 
+   transition: all .18s ease; 
+}
+
+.menu-navegacion a:hover{ 
+   background: rgba(0,255,159,0.06); 
+   transform: translateY(-3px); 
+   box-shadow: 0 6px 18px rgba(0,255,159,0.06); 
+}
+
+.menu-navegacion a:active{ 
+   transform: scale(.98); 
+}
+
+/*SECCIONES GENERALES*/
+main{ 
+   max-width: var(--maxancho); 
+   margin: 20px auto; 
+   padding: 0 12px; 
+}
+
+.seccion{ 
+   padding:22px; 
+   margin:16px 0; 
+   background: linear-gradient(180deg, #0f0f0f, #141414); 
+   border-radius:8px; 
+   border:1px solid rgba(255,255,255,0.02); 
+   box-shadow: 0 10px 30px rgba(0,0,0,0.6); 
+}
+
+.seccion h2{ 
+   color:var(--acento); 
+   margin-bottom:8px; 
+}
+
+/* ejemplo de pseudo-elemento usando*/
+.seccion p::first-letter{ 
+   color: var(--acento-2); 
+   font-size:1.6rem; 
+   font-weight:700; 
+   margin-right:6px; 
+}
+
+/* columnas de texto (ejemplo) */
+.columnas-texto{ 
+   column-count: 2; 
+   column-gap: 2rem; 
+   color:#d6d6d6; 
+   margin-bottom:12px; 
+}
+
+/*VÍDEOS (fila responsiva)*/
+.videos-row{ 
+   display:flex; 
+   gap:12px; 
+   flex-wrap:wrap; 
+   margin-top:10px; 
+}
+
+.video-demo{ 
+   width: 32%; 
+   min-width:220px; 
+   border-radius:6px; 
+   border:2px solid rgba(0,255,159,0.06); 
+   box-shadow: 0 8px 20px rgba(0,0,0,0.6); 
+}
+
+.lista1, .lista2{
+   margin-left: 3rem;
+}
+audio{
+   margin-top: 3rem;
+}
+
+/*GALERÍA 4x4 (grid) con animaciones*/
+.galeria{ 
+   display:grid; 
+   grid-template-columns: repeat(4, 1fr); 
+   gap:12px; 
+   margin-top:14px; 
+}
+
+.galeria img{ 
+   width:100%; 
+   height:160px; 
+   object-fit:cover; 
+   border-radius:6px; 
+   border:2px solid rgba(0,255,159,0.06); 
+   transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .28s; 
+}
+
+.galeria img:hover{ 
+   transform: scale(1.06) rotate(-0.3deg); 
+   box-shadow: 0 18px 40px rgba(0,255,159,0.12); 
+}
+
+/* efecto de overlay con pseudo-elemento ::after */
+.galeria img::after{ 
+   content:""; 
+   display:block; 
+   height:0; 
+}
+
+.galeria img:hover::after{ height:100%; }
+
+/*Tabla*/
+.tabla{ 
+   width:100%; 
+   border-collapse:collapse; 
+   margin-top:12px; 
+   background: linear-gradient(180deg,#081015,#0b0b0b); 
+}
+
+.tabla caption{ 
+   caption-side: top; 
+   padding:8px; 
+   color:var(--acento-2); 
+   font-weight:700; 
+}
+
+.tabla thead th{ 
+   padding:10px; 
+   background:var(--acento); 
+   color:#000; 
+   font-weight:700; 
+   text-transform:uppercase; 
+}
+
+.tabla td{ 
+   padding:10px; 
+   border:1px solid rgba(0,255,159,0.06);
+   color:#dcdcdc; 
+   text-align:center; 
+}
+
+.tabla tr:nth-child(even){ 
+   background: rgba(0,0,0,0.25); 
+}
+
+/*Formulario*/
+.formulario{ 
+   display:flex; 
+   flex-direction:column; 
+   gap:8px; 
+   max-width:720px; 
+}
+
+.formulario label{ 
+   color:var(--acento); 
+   font-weight:700; 
+}
+
+.formulario input, .formulario textarea{ 
+   background:#0d0d0d; 
+   color:var(--texto); 
+   border:1px solid rgba(0,255,159,0.12); 
+   padding:10px; 
+   border-radius:6px; 
+}
+
+.form-acciones{ 
+   display:flex; 
+   gap:8px; 
+   margin-top:8px; 
+}
+
+.btn-enviar{ 
+   background:var(--acento); 
+   color:#000; 
+   padding:10px 14px; 
+   border-radius:6px; 
+   border:none; 
+   font-weight:700; 
+}
+
+.btn-reset{ 
+   background:transparent; 
+   color:var(--acento); 
+   padding:10px 14px; 
+   border-radius:6px; 
+   border:1px solid rgba(255,255,255,0.04); 
+}
+
+/*Acordeón (estilos)*/
+.acordeon{ 
+   background:transparent; 
+   color:var(--acento); 
+   cursor:pointer; 
+   padding:12px; 
+   width:100%; 
+   text-align:left; 
+   border:1px solid rgba(0,255,159,0.06); 
+   margin-top:8px; 
+   border-radius:6px; 
+   font-weight:700; 
+}
+
+.acordeon.activo, .acordeon:hover{ 
+   background: rgba(0,255,159,0.04); 
+   box-shadow: 0 8px 20px rgba(0,0,0,0.6); 
+}
+
+.panel{ 
+   max-height:0; 
+   overflow:hidden; 
+   transition: max-height 0.25s ease; 
+   padding:0 12px; 
+   background: linear-gradient(180deg,#060606,#0b0b0b); 
+   border-radius:6px; 
+}
+
+/*Pie de pagina*/
+.pie{ 
+   text-align:center; 
+   padding:18px; 
+   margin-top:22px; 
+   background: linear-gradient(135deg, #000000 20%, #023404 100%);
+   border-top:3px solid var(--acento); 
+   color:var(--acento); 
+}
+
+/*Animaciones*/
+@keyframes entrada {
+  from { opacity:0; transform: translateY(6px); }
+  to { opacity:1; transform: translateY(0); }
+}
+.seccion{ animation: entrada .45s ease both; }
+
+/*media queeris*/
+@media (max-width: 980px){
+  .galeria{ grid-template-columns: repeat(3, 1fr); }
+  .videos-row{ flex-direction:column; }
+  .video-demo{ width:100%; }
+  .cabecera-contenido{ 
+   flex-direction:column; 
+   gap:10px; 
+   text-align:center; }
+}
+
+@media (max-width: 640px){
+  .galeria{ 
+   grid-template-columns: repeat(2, 1fr); 
+   gap:8px; 
+}
+
+  .columnas-texto{ column-count:1; }
+  .titulo-principal{ font-size:1.6rem; }
+  .menu-navegacion ul{ 
+   flex-direction:column; 
+   gap:6px; 
+   align-items:center; 
+}
+}
+
